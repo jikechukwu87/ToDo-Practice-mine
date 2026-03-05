@@ -1,0 +1,15 @@
+*{
+    margin:0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+.hidden{
+    display: none;
+}
+
+#text-container{
+    font-style: italic;
+    font-size: medium;
+}

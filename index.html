@@ -1,0 +1,36 @@
+<!Doctype html>
+<lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hybrid Multimedia Library ToDo List</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+  <main>
+   <h1>HYBRID MULTIMEDIA LIBRARY TODO LIST</h1>
+<form id="task-form" class="task-form hidden">
+  <input type="text" placeholder="title" id="title-input" required><br>
+  <input type="date" placeholder="date" id="date-input" required><br>
+  <textarea placeholder="description" cols="10" rows="8" id="description-input" required></textarea><br>
+  <button id="submit-btn" type="submit">submit</button><br>
+  <button id="cancel-btn" type="button">cancel</button>
+</form>
+  <button id="open-form-btn">open form</button>
+
+    
+   <dialog id="dialog-form">
+    <button id="discard-form-btn" type="button">close form</button>
+    <button id="keep-form-btn" type="button">keep</button>
+   </dialog> 
+
+  
+
+    <div id="tasks-container"></div>
+    <div id="text-container"></div>
+   </main>
+  <script src="index.js" defer></script>
+</body>
+
+
+</html>
